@@ -1,7 +1,7 @@
 # hello-portfolio
 My first GitHub repository - starting my coding journey
 
-# 👋 Hello, I'm Christa 
+# Hello, I'm Christa ヾ(•̀ ヮ <)و
 
 **Computer Science Student** | AI Specialization + Psychology Minor  
 📍 CUHKSZ | 🎯 Interested in Games, AI, and Interactive Experiences and Web Development
