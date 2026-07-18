@@ -18,12 +18,10 @@ My first GitHub repository - starting my coding journey
 3. Personal Website
 
 ## 📈 Currently Learning
-- Python fundamentals
 - Game development basics in Godot
-- Research methods in psychology
+- WebDev
 
 ## 📫 Connect With Me
 - Email: cfeyfelj@gmail.com
 
----
 *This repository marks the start of my public coding journey. Expect small projects and learning experiments as I grow.*
