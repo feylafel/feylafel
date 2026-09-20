@@ -39,7 +39,7 @@ I'm a Year 3 CS student building depth in **AI infrastructure, systems programmi
 
 - 📧 Email: cfeyfelj@gmail.com
 - 🌐 Website: *(coming soon)*
-- 💼 LinkedIn: *(add your link)*
+- 💼 LinkedIn: https://www.linkedin.com/in/christabellefj/
 
 ---
 
